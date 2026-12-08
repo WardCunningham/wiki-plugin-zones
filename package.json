@@ -24,14 +24,14 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.2",
-    "esbuild": "^0.27.1",
-    "eslint": "^9.39.2",
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
     "expect.js": "^0.3.1",
-    "globals": "^16.5.0",
+    "globals": "^17.15.0",
     "grunt-git-authors": "^3.2.0",
-    "moment-timezone": "^0.6.0",
-    "prettier": "^3.7.4"
+    "moment-timezone": "^0.6.6",
+    "prettier": "^3.10.2"
   },
   "license": "MIT",
   "repository": {
